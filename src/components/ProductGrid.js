@@ -20,9 +20,8 @@ const productCard = (product, quantity) => `
   </article>
 `;
 
-export function renderProductGrid(products, getQuantity) {
-  const container = $("#products");
-  container.innerHTML = products.length
+export function renderProductGrid(selector, products, getQuantity, emptyLabel = "products") {
+  $(selector).innerHTML = products.length
     ? products.map((product) => productCard(product, getQuantity(product.id))).join("")
-    : `<div class="no-results">No vegetables found. Try a different search.</div>`;
+    : `<div class="no-results">No ${emptyLabel} found. Try a different search.</div>`;
 }
