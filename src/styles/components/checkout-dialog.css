@@ -1,0 +1,72 @@
+.checkout-dialog {
+  width: min(460px, calc(100vw - 32px));
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  box-shadow: 0 20px 70px #17201440;
+}
+
+.checkout-dialog::backdrop {
+  background: #18231880;
+  backdrop-filter: blur(3px);
+}
+.checkout-form {
+  padding: 25px;
+}
+.dialog-heading {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 15px;
+}
+.dialog-heading h2 {
+  margin: 0;
+  font-size: 22px;
+}
+.dialog-heading p {
+  margin: 6px 0 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.dialog-close {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 24px;
+  line-height: 1;
+}
+.form-field {
+  display: block;
+  margin: 13px 0;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.form-field input,
+.form-field textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 11px 12px;
+  border: 1px solid #e1e6dc;
+  border-radius: 9px;
+  outline: none;
+  resize: vertical;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: #9cbe91;
+}
+
+.demo-notice {
+  margin: 14px 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+.place-order {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

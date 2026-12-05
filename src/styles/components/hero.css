@@ -1,0 +1,73 @@
+.hero {
+  position: relative;
+  display: flex;
+  min-height: 255px;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 36px 7%;
+  border-radius: 22px;
+  background: linear-gradient(110deg, #eaf3df 0%, #eaf3df 53%, #dcebcf 100%);
+}
+
+.hero::after {
+  position: absolute;
+  right: 7%;
+  bottom: -74px;
+  content: "🥬";
+  font-size: 240px;
+  opacity: 0.92;
+  transform: rotate(-15deg);
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 570px;
+}
+
+.eyebrow {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.hero p {
+  margin: 0;
+  color: #64705e;
+  font-size: 15px;
+}
+.hero-note {
+  display: inline-flex;
+  gap: 7px;
+  margin-top: 21px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 720px) {
+  .hero {
+    min-height: 225px;
+    padding: 27px 7%;
+  }
+  .hero::after {
+    right: -14px;
+    bottom: -38px;
+    font-size: 155px;
+    opacity: 0.55;
+  }
+  .hero-copy {
+    max-width: 80%;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-copy {
+    max-width: 100%;
+  }
+  .hero::after {
+    opacity: 0.23;
+  }
+}

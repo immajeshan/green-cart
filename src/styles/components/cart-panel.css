@@ -1,0 +1,127 @@
+.cart-panel {
+  position: sticky;
+  top: 94px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: white;
+}
+
+.cart-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.cart-title h2 {
+  margin: 0;
+  font-size: 18px;
+}
+.cart-title span {
+  color: var(--muted);
+  font-size: 12px;
+}
+.cart-items {
+  max-height: 300px;
+  overflow-y: auto;
+}
+.empty-cart {
+  padding: 29px 5px;
+  color: var(--muted);
+  text-align: center;
+}
+.empty-cart div {
+  margin-bottom: 9px;
+  font-size: 38px;
+}
+.empty-cart p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 39px minmax(0, 1fr) auto;
+  gap: 9px;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid #f0f1ed;
+}
+
+.cart-emoji {
+  font-size: 27px;
+}
+.cart-item-name {
+  font-size: 12px;
+  font-weight: 700;
+}
+.cart-item-price {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.cart-qty {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--green-dark);
+  font-size: 12px;
+  font-weight: 750;
+}
+.cart-qty button {
+  padding: 1px 5px;
+  border: 0;
+  background: transparent;
+  color: var(--green);
+  font-size: 17px;
+}
+
+.bill {
+  margin-top: 15px;
+}
+.bill-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  color: #687064;
+  font-size: 13px;
+}
+
+.bill-row.total {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.free-delivery {
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.checkout {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--green);
+  color: white;
+  font-weight: 750;
+}
+
+.checkout:hover {
+  background: var(--green-dark);
+}
+.checkout:disabled {
+  cursor: not-allowed;
+  background: #d7ddd2;
+}
+
+@media (max-width: 720px) {
+  .cart-panel {
+    position: static;
+  }
+}
