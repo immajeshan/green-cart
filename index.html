@@ -18,7 +18,12 @@
         <span>Choose your location ▾</span>
       </div>
       <label class="search">
-        <input id="search" type="search" placeholder="Search for vegetables..." aria-label="Search vegetables" />
+        <input
+          id="search"
+          type="search"
+          placeholder="Search for vegetables and fruits..."
+          aria-label="Search vegetables and fruits"
+        />
       </label>
       <button class="cart-jump" id="cartJump" type="button">
         🛒 <span>My cart</span> <span class="cart-count" id="headerCount">(0)</span>
@@ -45,7 +50,17 @@
       <nav class="categories" id="categories" aria-label="Vegetable categories"></nav>
 
       <div class="shop-layout">
-        <section class="products" id="products" aria-label="Vegetables"></section>
+        <div class="shop-main">
+          <section class="products" id="products" aria-label="Vegetables"></section>
+
+          <div class="section-heading">
+            <div>
+              <h2>Shop fruits</h2>
+              <p>Juicy, ripe and handpicked for you</p>
+            </div>
+          </div>
+          <section class="products" id="fruits" aria-label="Fruits"></section>
+        </div>
         <aside class="cart-panel" id="cart" aria-label="Shopping cart">
           <div class="cart-title">
             <h2>Your basket</h2>

@@ -1,7 +1,7 @@
 import "./styles/index.css";
 
 import { ALL_CATEGORIES } from "./config/constants.js";
-import { CATEGORIES, PRODUCTS } from "./data/products.js";
+import { CATEGORIES, FRUITS, PRODUCTS, VEGETABLES } from "./data/products.js";
 import { createCartStore } from "./store/cart.js";
 import { filterProducts } from "./store/catalog.js";
 import { initHeader, renderHeaderCount } from "./components/Header.js";
@@ -16,7 +16,9 @@ const toast = createToast();
 const filters = { category: ALL_CATEGORIES, query: "" };
 
 function renderProducts() {
-  renderProductGrid(filterProducts(PRODUCTS, filters), cart.getQuantity);
+  renderProductGrid("#products", filterProducts(VEGETABLES, filters), cart.getQuantity, "vegetables");
+  // Category chips are vegetable categories, so fruits only follow the search query.
+  renderProductGrid("#fruits", filterProducts(FRUITS, { query: filters.query }), cart.getQuantity, "fruits");
 }
 
 function renderCart() {
