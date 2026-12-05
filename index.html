@@ -48,12 +48,14 @@
         display: flex;
         align-items: center;
         gap: 9px;
-        color: var(--green-dark);
         font-size: 22px;
         font-weight: 850;
         letter-spacing: -1px;
         white-space: nowrap;
       }
+
+      .brand-green { color: var(--green-dark); }
+      .brand-cart { color: #d94343; }
 
       .brand-mark {
         display: grid;
@@ -385,8 +387,8 @@
   <body>
     <header class="topbar">
       <a class="brand" href="#" aria-label="GreenCart home">
-        <span class="brand-mark">🌿</span>
-        GreenCart
+        <span class="brand-mark">🧺</span>
+        <span><span class="brand-green">Green</span><span class="brand-cart">Cart</span></span>
       </a>
       <div class="delivery">
         <strong>Delivering to Home</strong>
